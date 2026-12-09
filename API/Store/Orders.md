@@ -39,25 +39,26 @@ This allows you to create an order
 | despatch_max | A date that the order needs to be despatched no later than | Date |  | NULL | N | N |
 | despatch_min | A date that the order needs to be despatched no earlier than | Date |  | NULL | N | N |
 | despatch_on | A date that the order needs to be despatched on | Date |  | NULL | N | N |
-| despatch_partorders | Indicates whether orders should be dispatched asap, regardless of if all items are available | Boolean |  | 0 | N | N |
+| despatch_partorders | Indicates whether orders should be dispatched asap, regardless of if all items are available | Boolean |  | false | N | N |
 | discount_tax | The total amount of tax the recipient saves, due to discounts | Float | Up to 2 decimal places and no larger than 99999999.99 | 0.00 | N | N |
 | documents | An array containing the documents related to this order - see [Orders Documents](Orders_Documents.md#create-orders-documents) | Array |  | NULL | N | N |
 | gift_message | A gift message from the customer if the order is a gift order | String | Up to 255 characters long | NULL | N | N |
 | globale_reference | Where an order is being sent via Global-e, provide the Global-e reference | String | Up to 20 characters long | NULL | N | N |
-| group_sameaddress | Indicates whether orders going to the same address should be grouped, or not | Boolean |  | 0 | N | N |
+| group_sameaddress | Indicates whether orders going to the same address should be grouped, or not | Boolean |  | false | N | N |
 | groupings | An array of groupings belonging to this order - see [Orders Groupings](Orders_Groupings.md#create-orders-groupings) | Array |  | NULL | N | N |
+| holds | An array of holds to place on this order - see [Orders Holds](Orders_Holds.md#create-orders-holds) | Array |  | NULL | N | N |
 | instructions | Any instructions for filtering | String |  | NULL | N | N |
 | ioss_number | A valid IOSS number if the order will be sent this way | String | Exactly 12 characters long | NULL | N | N |
-| is_amazon_premium | Indicates whether an order is an Amazon Premium order, or not | Boolean |  | 0 | N | N |
-| is_amazon_prime | Indicates whether an order is an Amazon Prime order, or not | Boolean |  | 0 | N | N |
-| is_amazon_selflabeller | Indicates whether an order is an Amazon order that needs to be self labelled, or not | Boolean |  | 0 | N | N |
-| is_b2b | Indicates whether the order is a B2B order, or not | Boolean |  | 0 | N | N |
-| is_fbaprep | Indicates whether an order is for FBA prep, or not | Boolean |  | 0 | N | N |
-| is_gift | Indicates whether an order is a gift, or not | Boolean |  | 0 | N | N |
-| is_pickup | Indicates whether the order will be picked up, or not | Boolean |  | 0 | N | N |
-| is_priority | Indicates whether the order should be given priority over other orders, or not | Boolean |  | 0 | N | N |
-| is_resend | Indicates whether the order is an order that has been resent, or not | Boolean |  | 0 | N | N |
-| is_test | Indicates whether an order is a test order, or not | Boolean |  | 0 | N | N |
+| is_amazon_premium | Indicates whether an order is an Amazon Premium order, or not | Boolean |  | false | N | N |
+| is_amazon_prime | Indicates whether an order is an Amazon Prime order, or not | Boolean |  | false | N | N |
+| is_amazon_selflabeller | Indicates whether an order is an Amazon order that needs to be self labelled, or not | Boolean |  | false | N | N |
+| is_b2b | Indicates whether the order is a B2B order, or not | Boolean |  | false | N | N |
+| is_fbaprep | Indicates whether an order is for FBA prep, or not | Boolean |  | false | N | N |
+| is_gift | Indicates whether an order is a gift, or not | Boolean |  | false | N | N |
+| is_pickup | Indicates whether the order will be picked up, or not | Boolean |  | false | N | N |
+| is_priority | Indicates whether the order should be given priority over other orders, or not | Boolean |  | false | N | N |
+| is_resend | Indicates whether the order is an order that has been resent, or not | Boolean |  | false | N | N |
+| is_test | Indicates whether an order is a test order, or not | Boolean |  | false | N | N |
 | marketplace_id | A valid Marketplace ID | Integer |  | NULL | N | N |
 | marketplace_order_number | The Order Number as provided by the Marketplace | String | Up to 255 characters long | NULL | N | N |
 | notes | Any extra notes pertaining to the order | String |  | NULL | N | N |
@@ -71,12 +72,12 @@ This allows you to create an order
 | properties | A JSON encoded array of properties related to the order | String |  | NULL | N | N |
 | reference_child_id | A child reference that corresponds to a Marketplace Order ID | String | Up to 255 characters long | NULL | N | N |
 | reference_id | A reference that corresponds to a Marketplace Order ID | String | Up to 255 characters long | NULL | N | N |
-| requires_booking | Indicates whether the order should be a booking or not | Boolean |  | 0 | N | N |
+| requires_booking | Indicates whether the order should be a booking or not | Boolean |  | false | N | N |
 | resend_order_id | Where the order is a resend, the original Order ID | Integer |  | NULL | N | N |
 | resend_reason | The reason why a resend is being sent out, only when `is_resend` is true | String | One of the following values: `item damaged`, `item defective`, `item not received`, `shipment damaged`, `shipment not received`, `unknown` | unknown | N | Y |
 | risk_score | A score related to the risk an order contains - the lower the score, the lower the risk | Integer | Up to 4 digits long<br/>Value must be between 0 and 1000 (inclusive) | 0 | N | N |
 | shipment_reference | A Shipment Reference that has been provided by the customer for the order | String | Up to 50 characters long | NULL | N | N |
-| shipping_lock | Indicates whether the shipping is locked, or not | Boolean |  | 0 | N | N |
+| shipping_lock | Indicates whether the shipping is locked, or not | Boolean |  | false | N | N |
 | shipping_method_code | The code of the shipping method | String | Between 1 and 40 characters long | NULL | Y | N |
 | shipping_method_name | The name of the shipping method | String | Between 1 and 100 characters long | NULL | Y | N |
 | shipping_tax | The total amount the recipient paid for tax for shipping | Float | Up to 2 decimal places and no larger than 99999999.99 | 0.00 | N | N |
@@ -124,28 +125,29 @@ This allows you to update a specific order
 | despatch_max | A date that the order needs to be despatched no later than | Date |  | NULL | N | N |
 | despatch_min | A date that the order needs to be despatched no earlier than | Date |  | NULL | N | N |
 | despatch_on | A date that the order needs to be despatched on | Date |  | NULL | N | N |
-| despatch_partorders | Indicates whether orders should be dispatched asap, regardless of if all items are available | Boolean |  | 0 | N | N |
+| despatch_partorders | Indicates whether orders should be dispatched asap, regardless of if all items are available | Boolean |  | false | N | N |
 | discount_tax | The total amount of tax the recipient saves, due to discounts | Float | Up to 2 decimal places and no larger than 99999999.99 | 0.00 | N | N |
 | documents | An array of documents belonging to the order - see [Orders Documents](Orders_Documents.md#update-orders-documents) | Array |  | NULL | N | N |
 | gift_message | A gift message from the customer if the order is a gift order | String | Up to 255 characters long | NULL | N | N |
 | globale_reference | Where an order is being sent via Global-e, provide the Global-e reference | String | Up to 20 characters long | NULL | N | N |
-| group_sameaddress | Indicates whether orders going to the same address should be grouped, or not | Boolean |  | 0 | N | N |
+| group_sameaddress | Indicates whether orders going to the same address should be grouped, or not | Boolean |  | false | N | N |
 | groupings | An array of groupings belonging to this order - see [Orders Groupings](Orders_Groupings.md#update-orders-groupings) | Array |  | NULL | N | N |
+| holds | An array of the order's holds to release - see [Orders Holds](Orders_Holds.md#update-orders-holds) | Array |  | NULL | N | N |
 | instructions | Any instructions for filtering | String |  | NULL | N | N |
 | ioss_number | A valid IOSS number if the order will be sent this way | String | Exactly 12 characters long | NULL | N | N |
-| is_b2b | Indicates whether the order is a B2B order, or not | Boolean |  | 0 | N | N |
-| is_fbaprep | Indicates whether an order is for FBA prep, or not | Boolean |  | 0 | N | N |
-| is_gift | Indicates whether an order is a gift, or not | Boolean |  | 0 | N | N |
-| is_pickup | Indicates whether the order will be picked up, or not | Boolean |  | 0 | N | N |
-| is_priority | Indicates whether the order should be given priority over other orders, or not | Boolean |  | 0 | N | N |
-| is_test | Indicates whether an order is a test order, or not | Boolean |  | 0 | N | N |
+| is_b2b | Indicates whether the order is a B2B order, or not | Boolean |  | false | N | N |
+| is_fbaprep | Indicates whether an order is for FBA prep, or not | Boolean |  | false | N | N |
+| is_gift | Indicates whether an order is a gift, or not | Boolean |  | false | N | N |
+| is_pickup | Indicates whether the order will be picked up, or not | Boolean |  | false | N | N |
+| is_priority | Indicates whether the order should be given priority over other orders, or not | Boolean |  | false | N | N |
+| is_test | Indicates whether an order is a test order, or not | Boolean |  | false | N | N |
 | notes | Any extra notes pertaining to the order | String |  | NULL | N | N |
 | packing_instructions | The instructions for the packing of the order | String |  | NULL | N | N |
 | po_number | A Purchase Order Number provided by the customer - cannot be changed once any of the order has been fulfilled, and cannot be cleared on an order paid by Purchase Order | String | Up to 30 characters long | NULL | N | N |
 | processed_at | A valid UTC datetime of when the order was last processed | Datetime |  | NULL | N | N |
-| requires_booking | Indicates whether the order should be a booking or not | Boolean |  | 0 | N | N |
+| requires_booking | Indicates whether the order should be a booking or not | Boolean |  | false | N | N |
 | risk_score | A score related to the risk an order contains - the lower the score, the lower the risk | Integer | Up to 4 digits long<br/>Value must be between 0 and 1000 (inclusive) | 0 | N | N |
-| shipping_lock | Indicates whether the order shipping is locked, or not | Boolean |  | 0 | N | N |
+| shipping_lock | Indicates whether the order shipping is locked, or not | Boolean |  | false | N | N |
 | shipping_method_code | The code of the shipping method, can only be updated while the order is open or on hold | String | Up to 40 characters long | NULL | N | Y |
 | shipping_method_name | The name of the shipping method, can only be updated while the order is open or on hold | String | Up to 100 characters long | NULL | N | Y |
 | shipping_tax | The total amount of shipping tax for the order | Float | Up to 2 decimal places and no larger than 99999999.99 | 0.00 | N | N |
@@ -208,6 +210,8 @@ This allows you to list orders
 | has_prerelease | Indicates whether the order has a pre-release item, or not | Boolean |  |
 | has_released | Indicates whether the order has a released item, or not | Boolean |  |
 | has_resends | Indicates whether the order has been resent | Boolean |  |
+| hold_flags | The types of the order's holds not yet released, comma separated - see [Orders Holds](Orders_Holds.md#view-orders-holds) | String |  |
+| holds | An array of the holds placed on this order, released ones included - see [Orders Holds](Orders_Holds.md#view-orders-holds) | Array |  |
 | instructions | Any instructions for filtering | String |  |
 | ioss_number | A valid IOSS number if the order will be sent this way | String | Exactly 12 characters long |
 | is_amazon_premium | Indicates whether an order is an Amazon Premium order, or not | Boolean |  |
@@ -216,6 +220,7 @@ This allows you to list orders
 | is_b2b | Indicates whether the order is a B2B order, or not | Boolean |  |
 | is_fbaprep | Indicates whether an order is for FBA prep, or not | Boolean |  |
 | is_gift | Indicates whether an order is a gift, or not | Boolean |  |
+| is_held | Indicates whether the order is held: its status is hold, or it has a hold not yet released | Boolean |  |
 | is_pickup | Indicates whether the order will be picked up, or not | Boolean |  |
 | is_priority | Indicates whether the order should be given priority over other orders, or not | Boolean |  |
 | is_resend | Indicates whether the order is an order that has been resent | Boolean |  |

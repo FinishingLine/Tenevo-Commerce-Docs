@@ -25,7 +25,7 @@ This allows you to create product variants
 | --- | --- | --- | --- | --- | --- | --- |
 | barcode | The manufacturers barcode on the item | String | Up to 50 characters long | NULL | N | N |
 | buffer_stock_level | The amount of stock to hold back as a buffer in primary Unit of Measure units | Integer | Between 1 and 10 digits long<br/>Value must be greater than or equal to 0 | 0 | N | N |
-| can_backorder | Indicates whether the variant can be back ordered, or not - a null value will use the parent product `can_backorder` status | Boolean |  | NULL | N | N |
+| can_backorder | Indicates whether the variant can be back ordered, or not - a blank value will use the parent product `can_backorder` status | Boolean |  | NULL | N | N |
 | case_size | The number of units with the given case, must be provided with `case_variant_id` | Integer | Between 1 and 10 digits long<br/>Value must be greater than or equal to 1 | NULL | N | Y |
 | case_variant_id | A valid Product Variant ID that is used as a complete case for this variant, must be provided with `case_size` | Integer |  | NULL | N | Y |
 | components | An array of components for this product variant - see [Products Variants Components](Products_Variants_Components.md#create-products-variants-components) | Array |  | NULL | N | N |
@@ -80,7 +80,7 @@ This allows you to update product variants
 | --- | --- | --- | --- | --- | --- | --- |
 | barcode | The manufacturers barcode on the item | String | Up to 50 characters long | NULL | N | N |
 | buffer_stock_level | The amount of stock to hold back as a buffer in primary Unit of Measure units | Integer | Between 1 and 10 digits long<br/>Value must be greater than or equal to 0 | 0 | N | N |
-| can_backorder | Indicates whether the variant can be back ordered, or not - a null value will use the parent product `can_backorder` status | Boolean |  | NULL | N | N |
+| can_backorder | Indicates whether the variant can be back ordered, or not - a blank value will use the parent product `can_backorder` status | Boolean |  | NULL | N | N |
 | case_size | The number of units with the given case, must be provided with `case_variant_id` | Integer | Between 1 and 10 digits long<br/>Value must be greater than or equal to 1 | NULL | N | Y |
 | case_variant_id | A valid Product Variant ID that is used as a complete case for this variant, must be provided with `case_size` | Integer |  | NULL | N | Y |
 | components | An array of components for this product variant - see [Products Variants Components](Products_Variants_Components.md#update-products-variants-components) | Array |  | NULL | N | N |

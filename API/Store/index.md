@@ -51,6 +51,7 @@ The following APIs are available for Store
 | Orders Fulfillments | Lists the parcels (or pallets) sent for orders, with their tracking and delivery status | [Details](Orders_Fulfillments.md) |
 | Orders Groupings | Manages Order Grouping | [Details](Orders_Groupings.md) |
 | Orders Groupings Items | Manages Order Grouping Items | [Details](Orders_Groupings_Items.md) |
+| Orders Holds | Manages Orders Holds | [Details](Orders_Holds.md) |
 | Orders Summary | Manages Orders Summary | [Details](Orders_Summary.md) |
 | Orders Taxes | Manages Orders Tax | [Details](Orders_Taxes.md) |
 | Pages | Manages Pages | [Details](Pages.md) |

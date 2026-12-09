@@ -25,7 +25,7 @@ This allows you to create customer profiles
 | --- | --- | --- | --- | --- | --- | --- |
 | attrset_id | A valid Attribute Set ID | Integer |  | NULL | Y | N |
 | email | The email address related to the profile user, required if username provided | String | Between 1 and 50 characters long | NULL | N | Y |
-| is_primary | Indicates whether the profile is the primary profile, or not | Boolean |  | NULL | N | N |
+| is_primary | Indicates whether the profile is the primary profile, or not | Boolean |  | false | N | N |
 | password | The password used to access the profile, required if username provided | String | Between 1 and 100 characters long | NULL | N | Y |
 | password_confirm | Confirmation of the password to use, must match `password`, required if username provided | String | Between 1 and 100 characters long | NULL | N | Y |
 | primary_address_id | A valid Customer Address ID | Integer |  | NULL | N | N |
@@ -53,7 +53,7 @@ This allows you to update customer profiles
 | Field | Description | Type | Requirements | Default | Required? | Conditional? |
 | --- | --- | --- | --- | --- | --- | --- |
 | email | The email address related to the profile user, required if username provided | String | Between 1 and 50 characters long | NULL | N | Y |
-| is_primary | Indicates whether the profile is the primary profile, or not | Boolean |  | NULL | N | N |
+| is_primary | Indicates whether the profile is the primary profile, or not | Boolean |  | false | N | N |
 | password | The password used to access the profile, required if username provided | String | Between 1 and 100 characters long | NULL | N | Y |
 | password_confirm | Confirmation of the password to use, must match `password`, required if username provided | String | Between 1 and 100 characters long | NULL | N | Y |
 | primary_address_id | A valid Customer Address ID | Integer |  | NULL | N | N |

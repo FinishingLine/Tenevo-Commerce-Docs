@@ -23,7 +23,7 @@ This allows you to create a type item
 
 | Field | Description | Type | Requirements | Default | Required? | Conditional? |
 | --- | --- | --- | --- | --- | --- | --- |
-| is_default | Indicates whether the item is the default value, or not, when supported | Boolean |  | 0 | N | N |
+| is_default | Indicates whether the item is the default value, or not, when supported | Boolean |  | false | N | N |
 | name | The name of the item | String | Between 1 and 100 characters long | NULL | Y | N |
 | sort_order | The default sort order | Integer | Up to 3 digits long | 0 | N | N |
 | value | The value of the item | String | Between 1 and 50 characters long | NULL | Y | N |
@@ -46,7 +46,7 @@ This allows you to update a specific type item
 
 | Field | Description | Type | Requirements | Default | Required? | Conditional? |
 | --- | --- | --- | --- | --- | --- | --- |
-| is_default | Indicates whether the item is the default value, or not, when supported | Boolean |  | 0 | N | N |
+| is_default | Indicates whether the item is the default value, or not, when supported | Boolean |  | false | N | N |
 | name | The name of the item | String | Between 1 and 100 characters long | NULL | Y | N |
 | sort_order | The default sort order | Integer | Up to 3 digits long | 0 | N | N |
 | status | The status of the item | String | One of the following values: `active`, `disabled` | NULL | Y | N |

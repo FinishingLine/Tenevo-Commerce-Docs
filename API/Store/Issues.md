@@ -27,7 +27,7 @@ This allows you to create issues
 | issue_type_id | A valid Issue Type ID | Integer | Up to 10 digits long | NULL | Y | N |
 | item_id | The ID of the item that has an issue that needs to be resolved | Integer |  | NULL | Y | N |
 | item_reference | A reference identifying the item further, where the item's ID cannot describe it alone - such as the SKU of a stranded SKU issue | String | Up to 255 characters long | NULL | N | N |
-| item_type | The type of item that has an issue that needs to be resolved | String | One of the following values: `customer`, `marketplace`, `order`, `return` | NULL | Y | N |
+| item_type | The type of item that has an issue that needs to be resolved | String | One of the following values: `customer`, `marketplace`, `order`, `product`, `return` | NULL | Y | N |
 | store_id | A valid Store ID | Integer |  | NULL | Y | N |
 
 ## Delete Issue
@@ -49,6 +49,7 @@ This allows you to update issues
 | Field | Description | Type | Requirements | Default | Required? | Conditional? |
 | --- | --- | --- | --- | --- | --- | --- |
 | customer_id | A valid Customer ID - can only update when customer_id is null | Integer |  | NULL | N | Y |
+| item_reference | A reference identifying the item further, where the item's ID cannot describe it alone - such as the SKU of a stranded SKU issue | String | Up to 255 characters long | NULL | N | N |
 | notes | Notes relating to the issue | String |  | NULL | N | N |
 | resolver_id | A valid Admin ID, required when status is closed | Integer |  | NULL | N | Y |
 | status | The status of the issue | String | One of the following values: `closed`, `open` | open | N | N |
@@ -74,7 +75,7 @@ This allows you to list issues
 | issue_type_id | A valid Issue Type ID | Integer | Up to 10 digits long |
 | item_id | The ID of the item that has an issue that needs to be resolved | Integer |  |
 | item_reference | A reference identifying the item further, where the item's ID cannot describe it alone - such as the SKU of a stranded SKU issue | String | Up to 255 characters long |
-| item_type | The type of item that has an issue that needs to be resolved | String | One of the following values: `customer`, `marketplace`, `order`, `return` |
+| item_type | The type of item that has an issue that needs to be resolved | String | One of the following values: `customer`, `marketplace`, `order`, `product`, `return` |
 | marketplace | The name of the marketplace the issue is about, where it is about a marketplace rather than a customer's order | String | Up to 255 characters long |
 | notes | Notes relating to the issue | String |  |
 | primary_first_name | The first name of the primary account holder of the customer | String |  |

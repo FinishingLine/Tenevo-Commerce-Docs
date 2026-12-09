@@ -23,7 +23,7 @@ This allows you to create an address for an order
 
 | Field | Description | Type | Requirements | Default | Required? | Conditional? |
 | --- | --- | --- | --- | --- | --- | --- |
-| address_lock | Indicates whether the address is locked from marketplace changes, or not | Boolean |  | 0 | N | N |
+| address_lock | Indicates whether the address is locked from marketplace changes, or not | Boolean |  | false | N | N |
 | address_type | The type of address | String | One of the following values: `delivery`, `invoice` | NULL | Y | N |
 | city | The city or town | String | Between 1 and 100 characters long | NULL | Y | N |
 | company_name | The name of the company where the recipient can be found | String | Up to 100 characters long | NULL | N | N |
@@ -31,7 +31,7 @@ This allows you to create an address for an order
 | ebay_vtn | The ebay VTN number related to the address | String | Up to 11 characters long | NULL | N | N |
 | email | An email address to contact the recipient with | String |  | NULL | N | N |
 | eori_number | The EORI number related to this address | String | Up to 20 characters long | NULL | N | N |
-| eu_movement_risk | Indicates if the order is at risk of entering the EU, or not | Boolean |  | NULL | N | N |
+| eu_movement_risk | Indicates if the order is at risk of entering the EU, or not | Boolean |  | false | N | N |
 | first_name | The first name of the recipient | String | Between 1 and 100 characters long | NULL | Y | N |
 | last_name | The last name/family name of the recipient | String | Between 1 and 100 characters long | NULL | Y | N |
 | line1 | First line of addresses | String | Between 1 and 200 characters long | NULL | Y | N |
@@ -68,14 +68,14 @@ This allows you to update a specific address in an order
 
 | Field | Description | Type | Requirements | Default | Required? | Conditional? |
 | --- | --- | --- | --- | --- | --- | --- |
-| address_lock | Indicates whether the address is locked from marketplace changes, or not | Boolean |  | NULL | N | N |
+| address_lock | Indicates whether the address is locked from marketplace changes, or not | Boolean |  | false | N | N |
 | city | The city or town | String | Between 1 and 100 characters long | NULL | Y | N |
 | company_name | The name of the company where the recipient can be found | String | Up to 100 characters long | NULL | N | N |
 | country_iso2 | A valid ISO 2 letter country code | String | Exactly 2 characters long | NULL | Y | N |
 | ebay_vtn | The ebay VTN number related to the address | String | Up to 11 characters long | NULL | N | N |
 | email | An email address to contact the recipient with | String |  | NULL | N | N |
 | eori_number | The EORI number related to this address | String | Up to 20 characters long | NULL | N | N |
-| eu_movement_risk | Indicates if the order is at risk of entering the EU, or not | Boolean |  | NULL | N | N |
+| eu_movement_risk | Indicates if the order is at risk of entering the EU, or not | Boolean |  | false | N | N |
 | first_name | The first name of the recipient | String | Between 1 and 100 characters long | NULL | Y | N |
 | last_name | The last name/family name of the recipient | String | Between 1 and 100 characters long | NULL | Y | N |
 | line1 | First line of addresses | String | Between 1 and 200 characters long | NULL | Y | N |
