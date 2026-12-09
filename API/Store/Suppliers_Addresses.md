@@ -28,7 +28,7 @@ This allows you to create an address for a supplier
 | contact_name | The name of a contact at the supplier | String | Up to 100 characters long | NULL | N | N |
 | country_iso2 | A valid ISO 2 letter country code | String | Exactly 2 characters long | NULL | Y | N |
 | email | An email address of the contact at the supplier | String | Up to 100 characters long | NULL | N | N |
-| is_primary | Indicates if this address is the primary address for the supplier | Boolean |  | 0 | N | N |
+| is_primary | Indicates if this address is the primary address for the supplier | Boolean |  | false | N | N |
 | line1 | First line of addresses | String | Between 1 and 200 characters long | NULL | Y | N |
 | line2 | Second line of addresses | String | Up to 200 characters long | NULL | N | N |
 | line3 | Third line of addresses | String | Up to 200 characters long | NULL | N | N |
@@ -63,7 +63,7 @@ This allows you to update a specific address in a supplier
 | contact_name | The name of a contact at the supplier | String | Up to 100 characters long | NULL | N | N |
 | country_iso2 | A valid ISO 2 letter country code | String | Exactly 2 characters long | NULL | Y | N |
 | email | An email address of the contact at the supplier | String | Up to 100 characters long | NULL | N | N |
-| is_primary | Indicates if this address is the primary address for the supplier | Boolean |  | 0 | N | N |
+| is_primary | Indicates if this address is the primary address for the supplier | Boolean |  | false | N | N |
 | line1 | First line of addresses | String | Between 1 and 200 characters long | NULL | Y | N |
 | line2 | Second line of addresses | String | Up to 200 characters long | NULL | N | N |
 | line3 | Third line of addresses | String | Up to 200 characters long | NULL | N | N |

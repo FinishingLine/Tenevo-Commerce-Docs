@@ -24,7 +24,7 @@ This allows you to create customers
 | Field | Description | Type | Requirements | Default | Required? | Conditional? |
 | --- | --- | --- | --- | --- | --- | --- |
 | addresses | An array of addresses that this customer belongs to - see [Customers Addresses](Customers_Addresses.md#create-customers-addresses) | Array |  | NULL | N | N |
-| amazon_fc | Indicates whether or not the customer is an Amazon Fulfillment Centre (for the purpose of FBA orders) | Boolean |  | NULL | N | N |
+| amazon_fc | Indicates whether or not the customer is an Amazon Fulfillment Centre (for the purpose of FBA orders) | Boolean |  | false | N | N |
 | approver_email | An email address of the approver, required when requires_approvedorders is true | String | Up to 50 characters long | NULL | N | Y |
 | attrset_id | A valid Attribute Set ID | Integer |  | NULL | Y | N |
 | company_name | The customers company name | String | Up to 100 characters long | NULL | N | N |
@@ -35,7 +35,7 @@ This allows you to create customers
 | eu_movement_risk | Indicates if orders are at risk of entering the EU, or not | Boolean |  | false | N | N |
 | marketplaces | An array of marketplaces that this customer belongs to - see [Customers Marketplaces](Customers_Marketplaces.md#create-customers-marketplaces) | Array |  | NULL | N | N |
 | profiles | An array of profiles that this customer belongs to - see [Customers Profiles](Customers_Profiles.md#create-customers-profiles) | Array |  | NULL | N | N |
-| requires_approvedorders | Indicates whether or not the customer requires orders to have approval being being processed | Boolean |  | NULL | N | N |
+| requires_approvedorders | Indicates whether or not the customer requires orders to have approval being being processed | Boolean |  | false | N | N |
 | status | The status of the customer | String | One of the following values: `active`, `hold` | active | N | N |
 | store_id | A valid Store ID | Integer |  | NULL | Y | N |
 | tax_class_id | A valid Tax Class ID | Integer |  | NULL | N | N |
@@ -60,8 +60,11 @@ This allows you to update customers
 
 | Field | Description | Type | Requirements | Default | Required? | Conditional? |
 | --- | --- | --- | --- | --- | --- | --- |
+| account_hold | Indicates whether every new order for the customer is held (an account hold), or not; turning it off leaves orders already held as they are | Boolean |  | false | N | N |
+| account_hold_by_id | The ID of the administrator setting the account hold; required when account_hold is turned on | Integer |  | NULL | N | Y |
+| account_hold_reason | Why the customer's orders are held; required while account_hold is true | String | Up to 255 characters long | NULL | N | Y |
 | addresses | An array of addresses that this customer belongs to - see [Customers Addresses](Customers_Addresses.md#update-customers-addresses) | Array |  | NULL | N | N |
-| amazon_fc | Indicates whether or not the customer is an Amazon Fulfillment Centre (for the purpose of FBA orders) | Boolean |  | NULL | N | N |
+| amazon_fc | Indicates whether or not the customer is an Amazon Fulfillment Centre (for the purpose of FBA orders) | Boolean |  | false | N | N |
 | approver_email | An email address of the approver, required when requires_approvedorders is true | String | Up to 50 characters long | NULL | N | Y |
 | company_name | The customers company name | String | Up to 100 characters long | NULL | N | N |
 | company_number | The customers company number | String | Up to 50 characters long | NULL | N | N |
@@ -70,7 +73,7 @@ This allows you to update customers
 | eori_number | The customers EORI number | String | Up to 20 characters long | NULL | N | N |
 | eu_movement_risk | Indicates if orders are at risk of entering the EU, or not | Boolean |  | false | N | N |
 | profiles | An array of profiles that this customer belongs to - see [Customers Profiles](Customers_Profiles.md#update-customers-profiles) | Array |  | NULL | N | N |
-| requires_approvedorders | Indicates whether or not the customer requires orders to have approval being being processed | Boolean |  | NULL | N | N |
+| requires_approvedorders | Indicates whether or not the customer requires orders to have approval being being processed | Boolean |  | false | N | N |
 | status | The status of the customer | String | One of the following values: `active`, `hold` | active | N | N |
 | tax_class_id | A valid Tax Class ID | Integer |  | NULL | N | N |
 | ukims_number | The customers UKIMS number | String | Up to 40 characters long | NULL | N | N |
@@ -87,6 +90,10 @@ This allows you to list customers
 
 | Field | Description | Type | Validation |
 | --- | --- | --- | --- |
+| account_hold | Indicates whether every new order for the customer is held (an account hold), or not | Boolean |  |
+| account_hold_at | A UTC datetime of when the customer's orders were set to be held | Datetime |  |
+| account_hold_by_id | The ID of the administrator who set the customer's orders to be held | Integer |  |
+| account_hold_reason | Why the customer's orders are held | String | Up to 255 characters long |
 | addresses | An array of addresses that this customer belongs to - see [Customers Addresses](Customers_Addresses.md#view-customers-addresses) | Array |  |
 | amazon_fc | Indicates whether or not the customer is an Amazon Fulfillment Centre (for the purpose of FBA orders) | Boolean |  |
 | approver_email | An email address of the approver, required when requires_approvedorders is true | String | Up to 50 characters long |

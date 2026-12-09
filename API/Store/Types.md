@@ -23,10 +23,10 @@ This allows you to create a type
 
 | Field | Description | Type | Requirements | Default | Required? | Conditional? |
 | --- | --- | --- | --- | --- | --- | --- |
-| can_itemsbedisabled | Indicates whether or not items can be disabled | Boolean |  | 0 | N | N |
-| can_itemsbeupdated | Indicates whether or not items can be updated | Boolean |  | 0 | N | N |
-| can_itemshavedefault | Indicates whether or not items can have a default option for the type | Boolean |  | 0 | N | N |
-| can_itemshavevalue | Indicates whether or not items can have a value | Boolean |  | 0 | N | N |
+| can_itemsbedisabled | Indicates whether or not items can be disabled | Boolean |  | false | N | N |
+| can_itemsbeupdated | Indicates whether or not items can be updated | Boolean |  | false | N | N |
+| can_itemshavedefault | Indicates whether or not items can have a default option for the type | Boolean |  | false | N | N |
+| can_itemshavevalue | Indicates whether or not items can have a value | Boolean |  | false | N | N |
 | code | Used to filter the types - if not provided, uses `name` | String | Between 1 and 50 characters long | NULL | N | Y |
 | items | An array of items that you want to use with this type - see [Types Items](Types_Items.md#create-types-items) | Array |  | NULL | N | N |
 | name | The name of the type | String | Between 1 and 50 characters long | NULL | Y | N |

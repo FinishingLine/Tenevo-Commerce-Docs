@@ -27,8 +27,8 @@ This allows you to create a support article
 | author_type | A valid ID for the given author type | String | Must have the value: `admin` | NULL | Y | N |
 | body | The body of the support article | String |  | NULL | Y | N |
 | folder_id | A valid ID for the given folder | Integer | Up to 10 digits long | NULL | Y | N |
-| is_internal | Indicates whether the article is the public, or internal | Boolean |  | 0 | N | N |
-| is_promoted | Indicates whether the article is being promoted | Boolean |  | 0 | N | N |
+| is_internal | Indicates whether the article is the public, or internal | Boolean |  | false | N | N |
+| is_promoted | Indicates whether the article is being promoted | Boolean |  | false | N | N |
 | status | The body of the support article | String | One of the following values: `active`, `draft` | draft | N | N |
 | store_id | A valid ID for the given store | Integer |  | NULL | Y | N |
 | title | The title of the support article | String | Between 1 and 100 characters long | NULL | Y | N |
@@ -55,8 +55,8 @@ This allows you to update a specific support article
 | author_type | A valid ID for the given author type | String | Must have the value: `admin` | NULL | Y | N |
 | body | The body of the support article | String |  | NULL | Y | N |
 | folder_id | A valid ID for the given folder | Integer | Up to 10 digits long | NULL | Y | N |
-| is_internal | Indicates whether the article is the public, or internal | Boolean |  | 0 | Y | N |
-| is_promoted | Indicates whether the article is being promoted | Boolean |  | 0 | Y | N |
+| is_internal | Indicates whether the article is the public, or internal | Boolean |  | false | Y | N |
+| is_promoted | Indicates whether the article is being promoted | Boolean |  | false | Y | N |
 | status | The body of the support article | String | One of the following values: `active`, `draft` | draft | N | N |
 | store_id | A valid ID for the given store | Integer | Up to 10 digits long | NULL | Y | N |
 | title | The title of the support article | String | Between 1 and 100 characters long | NULL | Y | N |

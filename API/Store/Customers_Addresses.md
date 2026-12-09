@@ -29,7 +29,7 @@ This allows you to create customer addresses
 | country_iso2 | A valid ISO 2 letter country code | String | Exactly 2 characters long | NULL | Y | N |
 | email | An email address relating to the address | String | Up to 100 characters long | NULL | N | N |
 | eori_number | The EORI number to use for this address, where null is provided the value from the customer record is used | String | Up to 20 characters long | NULL | N | N |
-| eu_movement_risk | Indicates if orders are at risk of entering the EU, or not, where null is provided the value from the customer record is used | Boolean |  | NULL | N | N |
+| eu_movement_risk | Indicates if orders are at risk of entering the EU, or not, where blank the value from the customer record is used | Boolean |  | NULL | N | N |
 | first_name | The first name of the addressee | String | Between 1 and 100 characters long | NULL | Y | N |
 | is_default | Indicates whether the address is the default for the given address type | Boolean |  | false | N | N |
 | last_name | The last name of the addressee | String | Between 1 and 100 characters long | NULL | Y | N |
@@ -74,7 +74,7 @@ This allows you to update customer addresses
 | country_iso2 | A valid ISO 2 letter country code | String | Exactly 2 characters long | NULL | Y | N |
 | email | An email address relating to the address | String | Up to 100 characters long | NULL | N | N |
 | eori_number | The EORI number to use for this address, where null is provided the value from the customer record is used | String | Up to 20 characters long | NULL | N | N |
-| eu_movement_risk | Indicates if orders are at risk of entering the EU, or not, where null is provided the value from the customer record is used | Boolean |  | NULL | N | N |
+| eu_movement_risk | Indicates if orders are at risk of entering the EU, or not, where blank the value from the customer record is used | Boolean |  | NULL | N | N |
 | first_name | The first name of the addressee | String | Between 1 and 100 characters long | NULL | Y | N |
 | is_default | Indicates whether the address is the default for the given address type | Boolean |  | false | N | N |
 | last_name | The last name of the addressee | String | Between 1 and 100 characters long | NULL | Y | N |

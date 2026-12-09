@@ -38,10 +38,10 @@ This allows you to create a shipment
 | est_delivery_date | The estimated delivery date of the shipment | Date |  | NULL | N | N |
 | eu_movement_risk | Indicates if the shipment is at risk of entering the EU, or not | Boolean |  | false | N | N |
 | ioss_number | The IOSS Number used for the shipment | String | Exactly 12 characters long | NULL | N | N |
-| is_b2b | Indicates whether the shipment is a B2B shipment, or not | Boolean |  | 0 | N | N |
-| is_pallet | Indicates whether the shipment is a pallet shipment, or not | Boolean |  | 0 | N | N |
-| is_returns | Indicates whether the shipment is a returns shipment, or not | Boolean |  | 0 | N | N |
-| is_selflabelled | Indicates whether the shipment is self labelled, or not. | Boolean |  | 0 | N | N |
+| is_b2b | Indicates whether the shipment is a B2B shipment, or not | Boolean |  | false | N | N |
+| is_pallet | Indicates whether the shipment is a pallet shipment, or not | Boolean |  | false | N | N |
+| is_returns | Indicates whether the shipment is a returns shipment, or not | Boolean |  | false | N | N |
+| is_selflabelled | Indicates whether the shipment is self labelled, or not. | Boolean |  | false | N | N |
 | notes | Notes relating to the shipment | String |  | NULL | N | N |
 | owner_id | A valid Owner ID | Integer |  | NULL | Y | N |
 | owner_type | The type of Owner | String | One of the following values: `order`, `return` | NULL | Y | N |
