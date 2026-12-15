@@ -109,19 +109,25 @@ Sub-codes related to transit events
 
 Sub-codes related to information surrounding a shipment
 
-| Sub-Code | Description              |
-| -------- | ------------------------ |
-| 600      | Info received            |
-| 601      | Shipment resealed        |
-| 602      | Shipment labeled         |
-| 603      | Shipment collected       |
-| 604      | Shipment address updated |
+| Sub-Code | Description                  |
+| -------- | ---------------------------- |
+| 600      | Info received                |
+| 601      | Shipment resealed            |
+| 602      | Shipment labeled             |
+| 603      | Shipment collected           |
+| 604      | Shipment address updated     |
+| 605      | Courier collection scheduled |
+| 606      | Courier collection failed    |
+| 607      | Courier collection cancelled |
+
+603, 605, 606 and 607 are the courier collecting the shipment from the sender, such as a customer's return. A
+recipient picking up their own shipment is 701 (available), 101 (picked up) or 207 (missed).
 
 [[Back to Event Codes]](#event-codes)
 
 ## Sub-Event: Out for Delivery
 
-Sub-codes related to a shipment dbeingout for delivery
+Sub-codes related to a shipment being out for delivery
 
 | Sub-Code | Description                    |
 | -------- | ------------------------------ |
