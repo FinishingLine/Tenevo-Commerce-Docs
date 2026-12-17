@@ -113,7 +113,8 @@ This allows you to update a specific order
 | booking_instructions | The instructions for the booking of the order | String |  | NULL | N | N |
 | booking_time | A time that the order is booked for - required if `requires_booking` is set to true | Time |  | NULL | N | Y |
 | cancelled_at | A valid UTC datetime of when the order was cancelled | Datetime |  | NULL | N | N |
-| cancelled_reason | The reason for a cancelled order | String |  | NULL | N | N |
+| cancelled_reason | The reason for a cancelled order, in words - the detail behind `cancelled_reason_code` | String |  | NULL | N | N |
+| cancelled_reason_code | Why the order is being cancelled, from the standard list - `other` when not given | String | One of the following values: `address`, `customer`, `duplicate`, `fraud`, `fulfilled_elsewhere`, `marketplace`, `order_changed`, `other`, `out_of_stock`, `payment`, `pricing`, `refunded` | NULL | N | N |
 | closed_at | A valid UTC datetime of when the order was closed | Datetime |  | NULL | N | N |
 | currency | A valid ISO 3 character currency code | String | Exactly 3 characters long | NULL | Y | N |
 | customs_duty_terms | The customs duty terms to use when sending out the order | String | One of the following values: `dap`, `ddp`, `default`, `dtp` | NULL | N | N |
@@ -176,7 +177,8 @@ This allows you to list orders
 | booking_instructions | The instructions for the booking of the order | String |  |
 | booking_time | A time that the order is booked for | Time |  |
 | cancelled_at | A UTC datetime of when the order was cancelled | Datetime |  |
-| cancelled_reason | The reason why the order was cancelled | String |  |
+| cancelled_reason | The reason why the order was cancelled, in words | String |  |
+| cancelled_reason_code | Why the order was cancelled, from the standard list - empty unless the order is cancelled | String | One of the following values: `address`, `customer`, `duplicate`, `fraud`, `fulfilled_elsewhere`, `marketplace`, `order_changed`, `other`, `out_of_stock`, `payment`, `pricing`, `refunded` |
 | closed_at | A UTC datetime of when the order was closed | Datetime |  |
 | company_name | The company name of the customer | String | Up to 255 characters long |
 | created_at | A UTC datetime of when the order was created | Datetime |  |
