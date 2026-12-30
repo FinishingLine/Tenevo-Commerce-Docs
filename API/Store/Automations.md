@@ -31,6 +31,8 @@ This allows you to create automations
 | owner_id | Where the automation is private, a valid Owner ID, required with owner_type | Integer |  | NULL | N | Y |
 | owner_type | Where the automation is private, a valid Owner Type, required with owner_id | String | Must have the value: `admin` | NULL | N | Y |
 | position | The position of the automation, used to determine the order of execution for events and sceduled automations, or the display position for macros | Integer | Up to 10 digits long<br/>Value must be greater than or equal to 0 | 0 | N | N |
+| stop_on_failure | Indicates if further automations should not be processed, where no conditions could be matched | Boolean |  | false | N | N |
+| stop_on_success | Indicates if further automations should not be processed, where conditions could be matched | Boolean |  | false | N | N |
 | store_id | A valid Store ID, where this automation belongs to a specific store | Integer |  | NULL | N | N |
 | triggered_by | How the automation should be triggered | String | One of the following values: `event`, `macro`, `schedule` | NULL | Y | N |
 | type | The type of automation | String | Between 1 and 100 characters long | NULL | Y | N |
@@ -62,6 +64,8 @@ This allows you to update automation
 | owner_type | Where the automation is private, a valid Owner Type, required with owner_id - can only remove the owner | String | Must have the value: `admin` | NULL | N | Y |
 | position | The position of the automation, used to determine the order of execution for events and sceduled automations, or the display position for macros | Integer | Up to 10 digits long<br/>Value must be greater than or equal to 0 | 0 | N | N |
 | status | The status of the automation | String | One of the following values: `active`, `inactive` | NULL | N | N |
+| stop_on_failure | Indicates if further automations should not be processed, where no conditions could be matched | Boolean |  | false | N | N |
+| stop_on_success | Indicates if further automations should not be processed, where conditions could be matched | Boolean |  | false | N | N |
 | store_id | A valid Store ID, where this automation belongs to a specific store | Integer |  | NULL | N | N |
 | type | The type of automation | String | Between 1 and 100 characters long | NULL | Y | N |
 
@@ -86,6 +90,8 @@ This allows you to list automation
 | owner_type | Where the automation is private, a valid Owner Type | String | Must have the value: `admin` |
 | position | The position of the automation, used to determine the order of execution for events and sceduled automations, or the display position for macros | Integer |  |
 | status | The status of the automation | String | One of the following values: `active`, `inactive` |
+| stop_on_failure | Indicates if further automations should not be processed, where no conditions could be matched | Boolean |  |
+| stop_on_success | Indicates if further automations should not be processed, where conditions could be matched | Boolean |  |
 | store | Where applicable to a specific Store, the name of the Store | String |  |
 | store_id | A valid Store ID, where this automation belongs to a specific store | Integer |  |
 | triggered_by | How the automation should be triggered | String | One of the following values: `event`, `macro`, `schedule` |
