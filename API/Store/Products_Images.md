@@ -63,5 +63,5 @@ This allows you to list product images
 | height | Where the media file is an image, the height of the image in pixels | Integer | Between 1 and 10 digits long |
 | media_id | A valid Media ID | Integer |  |
 | sort_order | The sort order of the images | Integer | Up to 3 digits long |
-| url | The full URL of the media file | String |  |
+| url | The relative URL of the media file | String |  |
 | width | Where the media file is an image, the width of the image in pixels | Integer | Between 1 and 10 digits long |
